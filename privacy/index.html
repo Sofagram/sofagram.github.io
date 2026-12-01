@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sofagram Privacy Policy</title>
+<meta name="robots" content="index,follow">
+<style>
+  :root { --bg: #ffffff; --fg: #18202c; --muted: #5a6474; --accent: #2f78d8; --line: #e3e8ef; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #11161d; --fg: #e8edf4; --muted: #9aa6b6; --accent: #4f94f0; --line: #253042; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem max(16px, env(safe-area-inset-left)) 4rem max(16px, env(safe-area-inset-right)); }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin: 2.2rem 0 .5rem; }
+  h3 { font-size: 1.05rem; margin: 1.4rem 0 .4rem; }
+  .date { color: var(--muted); margin: 0 0 2rem; }
+  .short { border-left: 3px solid var(--accent); padding: .25rem 0 .25rem 1rem; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.2rem; }
+  li { margin: .25rem 0; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Sofagram Privacy Policy</h1>
+<p class="date">Last updated: 1 December 2026</p>
+
+<p>Sofagram is an unofficial app for watching videos from your Telegram chats and channels on a TV (Samsung, LG,
+Android TV, Google TV and Amazon Fire TV). It is made by Yury Kalenkou, Poland. Contact for privacy questions:
+<a href="mailto:kolenkov.dev@gmail.com">kolenkov.dev@gmail.com</a>.</p>
+<p>Sofagram uses the Telegram API. It is not affiliated with or endorsed by Telegram.</p>
+
+<div class="short">
+<ul>
+  <li>We have no servers of our own. Your Telegram data goes between your TV and Telegram, and nowhere else.</li>
+  <li>We do not sell, share or rent data. We show no ads of our own and do not track you.</li>
+  <li>What the app keeps, it keeps on your TV. Deleting the app deletes it.</li>
+  <li>Sofagram does not share your internet connection with anyone and does not act as a proxy.</li>
+</ul>
+</div>
+
+<h2>1. Your Telegram account</h2>
+<p>You sign in by scanning a QR code with the Telegram app on your phone. If your account has a cloud password
+(two-step verification), you type it on the TV; Telegram's protocol checks it without the password itself leaving
+the TV, and the app never stores it. The TV then talks to Telegram's servers
+directly, over Telegram's own encrypted protocol (MTProto). Telegram sends your chats, channels, videos and account
+details to your TV to show them to you. We never receive them.</p>
+<p>Like every Telegram app, Sofagram also sends Telegram what Telegram needs to run your account on this TV:</p>
+<ul>
+  <li>the device name and system that Telegram lists under Settings → Devices (for example "Samsung Smart TV, Tizen
+  8.0", "LG Smart TV, webOS", or the maker and model of an Android TV or Fire TV with its Android version), the app
+  version and the app's language. On Android TV, Google TV and Fire TV, Telegram's library TDLib also sends the TV's time
+  zone (its offset from UTC);</li>
+  <li>which messages you saw in a chat you opened (read marks, and view counts of channel posts), as Telegram's own
+  apps do. A read mark is sent only for a video that was fully on screen; on Android TV, Google TV and Fire TV it must
+  also stay there for half a second, so videos you only scroll past send none. Like every Telegram app, a read mark
+  marks the chat as read up to that message;</li>
+  <li>that you saw or opened a sponsored message, also an ad shown in a channel video (section 5);</li>
+  <li>the reports you choose to send about a chat, a video or an ad (section 6);</li>
+  <li>on Android TV, Google TV and Fire TV, the block of a person you choose with "Block" on a private chat
+  (section 6).</li>
+</ul>
+<p>On Android TV, Google TV and Fire TV the app shows you as "online" in Telegram while it is on the screen, as
+Telegram's own apps do, and sets you offline when you leave it. On Samsung and LG it does not set your status to
+"online". Who can see your online status and last seen time is
+set in Telegram (Settings → Privacy and Security → Last Seen &amp; Online).</p>
+<p>Telegram processes this data under its own Privacy Policy:
+<a href="https://telegram.org/privacy">telegram.org/privacy</a>.</p>
+
+<h2>2. What stays on your TV</h2>
+<p>To keep you signed in and remember where you were, the app stores in the TV's app storage:</p>
+<ul>
+  <li>the Telegram session (the keys that keep this TV signed in);</li>
+  <li>the chats you chose to hide in the app;</li>
+  <li>where you stopped in each video (for "Continue watching");</li>
+  <li>your choices in Settings;</li>
+  <li>small chat photos, so the lists open faster (on Samsung and LG up to about 500 photos, about 5 MB);</li>
+  <li>crash reports that wait for your answer (see section 7);</li>
+  <li>on Fire TV, the year of birth you chose before signing in (and the month, if the app asked for it). The app
+  uses it only to check that you are an adult, and it never leaves the TV.</li>
+</ul>
+<p>On Samsung and LG TVs videos play from memory and are not saved on the TV.</p>
+<h3>On Android TV, Google TV and Fire TV</h3>
+<p>Here the app works through TDLib, Telegram's own library for apps. TDLib keeps on the TV:</p>
+<ul>
+  <li>a local database: the Telegram session, your chat list and details of messages, so lists open fast. The
+  database is encrypted; where the TV supports it, its key is protected by the Android Keystore;</li>
+  <li>a cache of thumbnails and of videos you watched. The cache is cleaned regularly to about 300 MB, and files not
+  used for 3 days are deleted.</li>
+</ul>
+<p>The app's data is excluded from Android's cloud backup and from moving to a new device, so the session never
+leaves this TV that way.</p>
+<p>None of this leaves the TV, except as part of the normal connection to Telegram (section 1) and the crash
+reports you agree to send (section 7). "Log out" in
+Settings ends the session on Telegram and removes this account's data from the TV: the session, hidden chats, viewing
+progress and cached photos and videos. Your choices in Settings stay. If Telegram cannot be reached at that moment,
+end the session from Telegram on your phone too (Settings → Devices). Deleting the app removes everything.</p>
+
+<h2>3. Your internet connection</h2>
+<p>Sofagram uses your TV's internet connection only for itself:</p>
+<ul>
+  <li>to connect to Telegram's servers;</li>
+  <li>to send crash reports to Sentry, only if you agree (section 7).</li>
+</ul>
+<p>Sofagram does not share your internet connection with anyone and does not act as a proxy. It does not let other
+people, companies or apps send traffic through your TV, it has no peer-to-peer function, and it does not use your
+connection for anyone else while it runs or in the background. The demo connects to nothing.</p>
+<p>On Android TV, Google TV and Fire TV you can choose to set a proxy for Telegram yourself (Settings → Proxy), for
+networks where Telegram does not connect. The app then connects to Telegram through that proxy. For an MTProto proxy, the app also tells Telegram the
+proxy's address and port, as Telegram's own apps do. Its owner can see your TV's
+IP address and that it connects to Telegram, but not your messages: they stay encrypted by Telegram's protocol. Turn
+it off in the same place.</p>
+
+<h2>4. Demo mode</h2>
+<p>"Try the demo" shows made-up channels and our own videos, stored inside the app. It does not connect to Telegram
+and stores nothing.</p>
+
+<h2>5. Ads</h2>
+<p>Telegram shows its own sponsored messages in channels, and may also show them in channel videos, as Telegram's API
+rules require. They
+come from Telegram; we earn nothing from them and add no ads of our own. When you see or open a sponsored message, the
+app tells Telegram, as Telegram requires. Telegram's ad rules:
+<a href="https://ads.telegram.org">ads.telegram.org</a>.</p>
+
+<h2>6. Content and reports</h2>
+<p>The app shows only chats and channels you already have in Telegram; it has no catalogue of public channels.
+Videos that Telegram marks as restricted or as sensitive (18+) are not shown. Self-destructing videos (with a timer,
+or ones Telegram shows only once) are not shown either.</p>
+<p>Chats also lists the chats in your Telegram archive, under "Archived". Home leaves out archived channels unless you
+turn on Settings → "Hidden and archived" → "Archived channels on Home". The app does not move chats into or out of
+your archive.</p>
+<p>To report a video or a chat to Telegram,
+hold OK on it on Home or in Chats (on Android TV, Google TV and Fire TV the Menu key works too) and choose "Report
+video" or "Report chat". To stop seeing a chat in the app, hold OK on it in Chats and choose "Hide from Home and
+Chats", or on one of its videos on Home and choose "Hide chat"; Settings → "Hidden and archived" → "Hidden chats"
+shows it again. Hiding works only in this app; it does not change anything in Telegram. To report an ad, open "About this ad" and choose Report.</p>
+<p>"Block" on a private chat (Android TV, Google TV and Fire TV) blocks the person in Telegram, on all your devices,
+and hides the chat here; you unblock them in Telegram. "Block in Sofagram" on a channel or a supergroup (and on every chat
+on Samsung and LG) only hides it in this app, like "Hide". Our Terms of Use:
+<a href="../terms/">Sofagram Terms of Use</a>.</p>
+
+<h2>7. Crash reports</h2>
+<p>The app can send us a report when it fails, but only if you agree. After an error, the next
+time you open the app it asks "Send a crash report?". You can answer Not now (or press Back: the report waits for
+the next start), Send (only these reports), Always send (these and later ones, without asking), or Never send (these
+are deleted, and no report is kept or sent from then on). You can change your answer at any time in Settings → Crash
+reports: Ask (the default), Always or Never.</p>
+<p>Until they are sent, reports wait on your TV: at most 10, for at most 7 days. A report put off three times is
+deleted; on Samsung and LG also one not delivered three times.</p>
+<p>On Samsung and LG a report holds only:</p>
+<ul>
+  <li>the error: its type, and where in the app's code it happened. For the browser's own error types also its text,
+  with numbers, words in quotes, links and file paths removed;</li>
+  <li>the app version and the TV platform (Samsung or LG);</li>
+  <li>the TV's system and its version (for example Tizen 8.0, or webOS with its browser version).</li>
+</ul>
+<p>On Android TV, Google TV and Fire TV a report holds only:</p>
+<ul>
+  <li>the error: its type, and where in the app's code it happened, also in Telegram's library (TDLib) and, on
+  Android 11 and later, when the app stopped responding. For the system's own error types (Android, Java, Kotlin)
+  also its text, with numbers, words in quotes, links and file paths removed;</li>
+  <li>the app version, and whether the TV is an Android TV or a Fire TV;</li>
+  <li>the TV's Android version and system build, and its maker, model, memory size and screen
+  resolution. Not the TV's name (often its owner's), no identifier of the TV, and not its language or time zone.</li>
+</ul>
+<p>A report never holds your chats, names, messages, videos, phone number or Telegram account, and no record of what
+you did in the app. The app sends at most 10 reports a day.</p>
+<p>Reports go to Sentry (Functional Software, Inc.), which stores them for us in its EU region (Frankfurt, Germany).
+Like any server, Sentry sees the TV's IP address when a report arrives. The app tells Sentry not to use it as yours,
+and Sentry is set not to store the address. Sentry may still keep the approximate place it points to (country and town)
+with the report. Sentry deletes reports after at most 90 days.</p>
+<p>Apart from these crash reports, the app sends no analytics on any TV: it counts no screens, key presses or
+watching time.
+The TV's app store may collect its own technical data (for example crash statistics) under its own policy.</p>
+
+<h2>8. Legal basis (GDPR)</h2>
+<p>Showing your Telegram content and keeping the session on your TV: performance of the service you asked for
+(Art. 6(1)(b) GDPR).</p>
+<p>Crash reports: your consent (Art. 6(1)(a) GDPR), asked before any report leaves the TV. Until you answer, a report
+stays in the app's own storage on your TV, already stripped as section 7 describes, and nobody reads it; Never send
+deletes it, and so does the end of its 7 days. You can withdraw your consent at any time in Settings → Crash reports
+(Never); this does not affect reports already sent.</p>
+
+<h2>9. Your rights</h2>
+<p>You can ask us about any data we hold about you, and ask us to correct or delete it. In practice we hold none that
+identifies you: your data is on your TV and at Telegram, and crash reports have no name or account in them, so we
+cannot tell which reports are yours. To delete your Telegram data or account, use Telegram (Settings → Privacy and
+Security) or <a href="https://my.telegram.org/deactivate">my.telegram.org/deactivate</a>; Settings → "Delete your
+Telegram account" in the app shows that page as a QR code. You can also complain to your
+data protection authority (in Poland: UODO, <a href="https://uodo.gov.pl">uodo.gov.pl</a>).</p>
+
+<h2>10. Children</h2>
+<p>Sofagram is not directed at children. Telegram's own age rules apply to every Telegram account.</p>
+
+<h2>11. Changes</h2>
+<p>We will update this page when the app changes what it does with data, and change the date above.</p>
+
+<footer>Sofagram — unofficial Telegram client for TV.</footer>
+</main>
+</body>
+</html>
